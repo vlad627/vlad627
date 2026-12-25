@@ -1,16 +1,14 @@
-## Hi there 👋
+# Привет! 👋
 
-<!--
-**vlad627/vlad627** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Изучаю веб-разработку. Здесь собираю учебные проекты по JavaScript, Git и работе с HTTP API.
 
-Here are some ideas to get you started:
+## Что уже сделал
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Тема | Практика |
+| --- | --- |
+| 🌦️ HTTP и Postman | Настроил окружение и выполнил GET-запросы к Open-Meteo |
+| 🧰 Git | Создал локальный репозиторий и сохранил README и скрипт отдельными коммитами |
+
+## Что изучаю дальше
+
+Ветки, слияния и работа с удалёнными репозиториями. В каждом новом проекте стараюсь оставлять понятное описание запуска и историю изменений.
